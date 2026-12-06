@@ -1,0 +1,109 @@
+{
+  "hash": "133774a5",
+  "configHash": "4ebe7201",
+  "lockfileHash": "2d96d7ae",
+  "browserHash": "b3c46def",
+  "optimized": {
+    "@react-three/drei": {
+      "src": "../../@react-three/drei/index.js",
+      "file": "@react-three_drei.js",
+      "fileHash": "288b05bd",
+      "needsInterop": false
+    },
+    "@react-three/fiber": {
+      "src": "../../@react-three/fiber/dist/react-three-fiber.esm.js",
+      "file": "@react-three_fiber.js",
+      "fileHash": "d8647833",
+      "needsInterop": false
+    },
+    "@xyflow/react": {
+      "src": "../../@xyflow/react/dist/esm/index.js",
+      "file": "@xyflow_react.js",
+      "fileHash": "ccde7976",
+      "needsInterop": false
+    },
+    "framer-motion": {
+      "src": "../../framer-motion/dist/es/index.mjs",
+      "file": "framer-motion.js",
+      "fileHash": "5cd1170c",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "86e7e2d3",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "ffa87523",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "57f23685",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "a440d3ee",
+      "needsInterop": true
+    },
+    "recharts": {
+      "src": "../../recharts/es6/index.js",
+      "file": "recharts.js",
+      "fileHash": "2789ed65",
+      "needsInterop": false
+    },
+    "three": {
+      "src": "../../three/build/three.module.js",
+      "file": "three.js",
+      "fileHash": "c440bc03",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "hls-RFNXUKRX": {
+      "file": "hls-RFNXUKRX.js"
+    },
+    "vision_bundle-LLIQGPKY": {
+      "file": "vision_bundle-LLIQGPKY.js"
+    },
+    "chunk-XY7NUWS2": {
+      "file": "chunk-XY7NUWS2.js"
+    },
+    "chunk-KR2LZOYE": {
+      "file": "chunk-KR2LZOYE.js"
+    },
+    "chunk-SGSA57IK": {
+      "file": "chunk-SGSA57IK.js"
+    },
+    "chunk-A5WKIJPV": {
+      "file": "chunk-A5WKIJPV.js"
+    },
+    "chunk-KY7JXB3W": {
+      "file": "chunk-KY7JXB3W.js"
+    },
+    "chunk-RRJE4ZU6": {
+      "file": "chunk-RRJE4ZU6.js"
+    },
+    "chunk-SVOTPMC6": {
+      "file": "chunk-SVOTPMC6.js"
+    },
+    "chunk-TD6ZQP4T": {
+      "file": "chunk-TD6ZQP4T.js"
+    },
+    "chunk-FXOGJHNW": {
+      "file": "chunk-FXOGJHNW.js"
+    },
+    "chunk-IHX5ECWY": {
+      "file": "chunk-IHX5ECWY.js"
+    },
+    "chunk-ZPWHCABL": {
+      "file": "chunk-ZPWHCABL.js"
+    }
+  }
+}
